@@ -20,6 +20,7 @@
 - [010 — Пять AI-ролей: кто собирает один материал?](posts/010-five-roles-one-author.ru.md)
 - [011 — Файл сохранён. А сотрудник сможет с ним работать?](posts/011-stored-file-connected-workflow.ru.md) — плановая дата — 16 ноября 2026 года (Asia/Shanghai).
 - [012 — Одна заявка, два входа: кто отвечает?](posts/012-one-intake-clear-owner.ru.md) — плановая дата — 4 декабря 2026 года (Asia/Shanghai).
+- [013 — Материалы были готовы. Публикация — ещё нет](posts/013-collected-versus-published.ru.md) — плановая дата — 6 декабря 2026 года (Asia/Shanghai).
 
 ## Подтверждённые вехи
 

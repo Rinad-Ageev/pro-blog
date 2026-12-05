@@ -20,6 +20,7 @@ I wanted to cover gaps in the warehouse, where manual controls were no longer en
 - [010 — Five AI roles: who assembles one article?](posts/010-five-roles-one-author.en.md)
 - [011 — The file is stored. Can an employee use it?](posts/011-stored-file-connected-workflow.en.md) — planned for 16 November 2026 (Asia/Shanghai).
 - [012 — One request, two entry points: who is responsible?](posts/012-one-intake-clear-owner.en.md) — planned for 4 December 2026 (Asia/Shanghai).
+- [013 — The content was ready. Publication was not.](posts/013-collected-versus-published.en.md) — planned for 6 December 2026 (Asia/Shanghai).
 
 ## Documented milestones
 
