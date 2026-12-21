@@ -21,6 +21,7 @@
 - [011 — 文件保存了，员工就能使用了吗？](posts/011-stored-file-connected-workflow.zh-CN.md) — 计划发布日期：2026年11月16日（Asia/Shanghai）。
 - [012 — 一份申请有两个入口，谁负责？](posts/012-one-intake-clear-owner.zh-CN.md) — 计划发布日期：2026年12月4日（Asia/Shanghai）。
 - [014 — 图片文件存在，为什么路径仍然重要？](posts/014-image-path-and-reader.zh-CN.md) — 计划发布日期：2026年12月8日（Asia/Shanghai）。
+- [015 — 交接文章时，同事在预览里看到了什么？](posts/015-article-preview-and-handoff.zh-CN.md)
 - [013 — 内容准备好了，发布还没有完成](posts/013-collected-versus-published.zh-CN.md) — 计划发布日期：2026年12月6日（Asia/Shanghai）。
 
 ## 有记录支持的里程碑

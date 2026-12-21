@@ -21,6 +21,7 @@
 - [011 — Файл сохранён. А сотрудник сможет с ним работать?](posts/011-stored-file-connected-workflow.ru.md) — плановая дата — 16 ноября 2026 года (Asia/Shanghai).
 - [012 — Одна заявка, два входа: кто отвечает?](posts/012-one-intake-clear-owner.ru.md) — плановая дата — 4 декабря 2026 года (Asia/Shanghai).
 - [014 — Изображение есть в файлах. Почему путь всё равно важен?](posts/014-image-path-and-reader.ru.md) — плановая дата — 8 декабря 2026 года (Asia/Shanghai).
+- [015 — Как передать статью коллеге и проверить, что он видит](posts/015-article-preview-and-handoff.ru.md)
 - [013 — Материалы были готовы. Публикация — ещё нет](posts/013-collected-versus-published.ru.md) — плановая дата — 6 декабря 2026 года (Asia/Shanghai).
 
 ## Подтверждённые вехи
